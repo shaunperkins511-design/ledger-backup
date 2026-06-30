@@ -1,4 +1,5 @@
-
+account Assets:Crypto:Polygon:Hot_Wallet
+    ; Address: [0x0a7D3e1950922Aa5521EB8Ec1f0A10676D2F2A14]
 2026-06-30 * Flash Loan Swarm Liquidity Provision
     Expenses:DeFi:Fees    2.5 SOL
     Assets:Crypto:Solana:Trading_Hive
@@ -26,3 +27,26 @@
 2026-06-30 * Cross-Chain Arbitrage Revenue Realization Capture
     Assets:Crypto:Polygon:Hot_Wallet    250.00 POL
     Income:DeFi:Arbitrage
+
+2026-06-30 * Autonomous Sweep to Spendable_Card_Wallet
+    Assets:Crypto:Spendable_Card_Wallet    150.00 POL
+    Income:DeFi:Trading_Yields
+
+2026-06-30 * Autonomous Sweep to Cold_Storage
+    Assets:Crypto:Cold_Storage    75.00 POL
+    Income:DeFi:Trading_Yields
+
+2026-06-30 Stablecoin Off-Ramp Route
+    Assets:Crypto:Spritz_OffRamp_Gateway                 100.00 USDC
+    Assets:Crypto:Polygon:Hot_Wallet                     -100.00 USDC
+
+2026-06-30 Real-World Off-Ramp Transfer
+    Assets:Crypto:Spritz_OffRamp_Gateway               433.60 USDC
+    Assets:Crypto:Polygon:Hot_Wallet                  -433.60 USDC
+
+; ==============================================================================
+; SYSTEM ACCOUNT ALIAS DEFINITIONS — SPECIFIC NODE REGISTRY
+; ==============================================================================
+account Assets:Crypto:Polygon:Hot_Wallet
+    note Address: 0x0a7D3e1950922Aa5521EB8Ec1f0A10676D2F2A14
+    type Asset
