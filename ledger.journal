@@ -10,3 +10,7 @@
 2026-06-30 * Agent Automated State Synchronization Sync Fee
     Expenses:System:Maintenance    1.15 POL
     Assets:Crypto:Polygon:Hot_Wallet
+
+2026-06-30 * Cross-Chain Arbitrage Execution Gas Draw
+    Expenses:DeFi:Trading    8.50 POL
+    Assets:Crypto:Polygon:Hot_Wallet
