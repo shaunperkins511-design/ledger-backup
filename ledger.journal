@@ -22,3 +22,7 @@
 2026-06-30 * Cross-Chain Arbitrage Execution Gas Draw
     Expenses:DeFi:Trading    8.50 POL
     Assets:Crypto:Polygon:Hot_Wallet
+
+2026-06-30 * Cross-Chain Arbitrage Revenue Realization Capture
+    Assets:Crypto:Polygon:Hot_Wallet    250.00 POL
+    Income:DeFi:Arbitrage
